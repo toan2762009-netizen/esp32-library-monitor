@@ -1,0 +1,39 @@
+# Secrets & credentials (never commit)
+secrets.h
+**/secrets.h
+
+# Compiled C/C++ binaries and object files
+tests/test_math
+*.o
+*.out
+*.exe
+*.d
+
+# Arduino build outputs
+build/
+*.bin
+*.elf
+*.map
+
+# Python virtual environments and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Generated data captures and plots (keep directory via .gitkeep)
+data/*
+!data/.gitkeep
+
+# macOS & OS artifacts
+.DS_Store
+._*
+Thumbs.db
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
